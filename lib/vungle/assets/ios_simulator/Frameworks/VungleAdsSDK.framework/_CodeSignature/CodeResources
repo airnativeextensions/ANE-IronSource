@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/VungleAdsSDK-Swift.h</key>
 		<data>
-		3jFJdBoZ27pHoGdgaxfFjF5gGEw=
+		daAa8/n4e6DFy/lbY40NeFrsNUw=
 		</data>
 		<key>Headers/VungleAdsSDK.h</key>
 		<data>
@@ -14,51 +14,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		jgS9p4kr4jYBUiN+DyiHwTrdlTo=
-		</data>
-		<key>LICENSE</key>
-		<data>
-		rUPj5IQNVR0nlvJuGO6fFxr8uYE=
+		r4lc8PTj4sAnu/u67vyUAOdBa64=
 		</data>
 		<key>Modules/VungleAdsSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		Hj27+YrnCXKi5p3i4Yn5qKkbCxo=
+		D4aXsDYyLMGYspN0wKxY5Zu+wFA=
 		</data>
 		<key>Modules/VungleAdsSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		lqABv866xzccV3Y7mFaLl7zQFBc=
+		hV0bEsHHvGIol8w8hw4I8wee4os=
 		</data>
 		<key>Modules/VungleAdsSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		g/ybNmD4Kvp5aOk8gNGivEOQf+s=
+		OfasUV3s9QcdkJ7djOe7hUqVwHY=
 		</data>
 		<key>Modules/VungleAdsSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		lqABv866xzccV3Y7mFaLl7zQFBc=
+		hV0bEsHHvGIol8w8hw4I8wee4os=
 		</data>
 		<key>Modules/VungleAdsSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		SzctrO0UQS/vG9x5firHKs4cabE=
+		Kw6DQx+0jAbkAPFvJSKve5t5TEU=
 		</data>
 		<key>Modules/VungleAdsSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		Hj27+YrnCXKi5p3i4Yn5qKkbCxo=
+		D4aXsDYyLMGYspN0wKxY5Zu+wFA=
 		</data>
 		<key>Modules/VungleAdsSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		gLK6fIiXRAnWdVvFByWeNUUZSKU=
+		jbu1cNSG43T38taciDT2e2FI08Q=
 		</data>
 		<key>Modules/VungleAdsSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		mHvChHUsjdCHNBD58dAQjyTblhE=
+		Y2ffJ8CqFhKrAcm3YywyXhO4EbA=
 		</data>
 		<key>Modules/VungleAdsSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		gLK6fIiXRAnWdVvFByWeNUUZSKU=
+		jbu1cNSG43T38taciDT2e2FI08Q=
 		</data>
 		<key>Modules/VungleAdsSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		AZ9xUKAo/hv3p4EmjPw/a6AGWic=
+		g5Ozcd0XOVPR56evOgBmgSfauA4=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -66,7 +62,7 @@
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
-		99lHiKAMEwibufp7vGK7r8V203g=
+		COhxM0H7+Gp/ed2fy4Li+IZWHRQ=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -75,7 +71,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2DZSlwtrzX4zPa8sugppdDUQqRnAk0Fbgw6g6fyb/MM=
+			KbqqEzxdFDYPtALRj283tVCIVrewQuvAeQhkdWgMhSc=
 			</data>
 		</dict>
 		<key>Headers/VungleAdsSDK.h</key>
@@ -85,81 +81,74 @@
 			jc62sKtWCA+1odD4FvDuHI5s164EOyNwzHparHXvtwI=
 			</data>
 		</dict>
-		<key>LICENSE</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			i49LJpoetP0BJdJIWfX41svXlZaFbeKbCGlchSlWkVs=
-			</data>
-		</dict>
 		<key>Modules/VungleAdsSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gGsfWBZGH5l3luYPMd8PmR6Is4exUIC23JP/LS2VWrU=
+			qXOXaGy5IF1aQ0sZ+sVdelXAfoOBrlKMGl+37NnM2Mw=
 			</data>
 		</dict>
 		<key>Modules/VungleAdsSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZsSrRd+LydbOX9MnwuFjs89FYa6rTQjdbP/fCIPnCHE=
+			vKXctd/APCTVEWhOFtd71GkjKz5ijPLo4qhbPLHhaeY=
 			</data>
 		</dict>
 		<key>Modules/VungleAdsSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Lk7dn8lURkcAM4WTVuCD+zDBdE85uMWg0O9VEO62vi4=
+			vDb05mloDR3wniY5kysukskSHEHmjkgvbHd1FBO44Fg=
 			</data>
 		</dict>
 		<key>Modules/VungleAdsSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZsSrRd+LydbOX9MnwuFjs89FYa6rTQjdbP/fCIPnCHE=
+			vKXctd/APCTVEWhOFtd71GkjKz5ijPLo4qhbPLHhaeY=
 			</data>
 		</dict>
 		<key>Modules/VungleAdsSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jszOrZ+lV9I4k9hSNwEBlBjXrl1Q0TV5EUtWEFAGvIw=
+			H6G9xwbATyZ7kGEZiOUkvs7T8pLSx/VUTWw0GPBhhLA=
 			</data>
 		</dict>
 		<key>Modules/VungleAdsSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gGsfWBZGH5l3luYPMd8PmR6Is4exUIC23JP/LS2VWrU=
+			qXOXaGy5IF1aQ0sZ+sVdelXAfoOBrlKMGl+37NnM2Mw=
 			</data>
 		</dict>
 		<key>Modules/VungleAdsSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5rnh2QOweXes7sjrrmqDyvDnlKXqez6SknQ9d3a9HT4=
+			iS7f35XSA2X+0AGq/zLgAjFTdstTFq8BJtivuRdJ7BA=
 			</data>
 		</dict>
 		<key>Modules/VungleAdsSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			t+1eADBtMuPHltPn5CKc3a46py+EoqNQI5PMzFKYfxw=
+			BdnKOLMI2jWE4cM1o4aWbQKEU5LQz4e4PRVPCtUmcv4=
 			</data>
 		</dict>
 		<key>Modules/VungleAdsSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5rnh2QOweXes7sjrrmqDyvDnlKXqez6SknQ9d3a9HT4=
+			iS7f35XSA2X+0AGq/zLgAjFTdstTFq8BJtivuRdJ7BA=
 			</data>
 		</dict>
 		<key>Modules/VungleAdsSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			him+tAM1rLd+ao8hDmG7LQ3lKGBJsoxypfYUAWKYot8=
+			P6gzT6tRh6QOjTYp6WrLaofRpYwv4VLADE94P4Ts9c0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -173,7 +162,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RX/aXFa+FOCjdkY1ix5eE2OBHeionXWqGUSFGTmdVUQ=
+			YAGiRWxwvRHypK5douHP5fWvYgPwyj/xXlq1RpJ1kAQ=
 			</data>
 		</dict>
 	</dict>

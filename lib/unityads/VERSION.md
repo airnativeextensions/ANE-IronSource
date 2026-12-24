@@ -2,4 +2,4 @@
 
 | Extension | Version | Android Lib | iOS Lib |
 | --- | --- | --- | --- |
-| com.distriqt.ironsource.UnityAds | 5.0.1 | 4.3.51 | 4.3.49 |
+| com.distriqt.ironsource.UnityAds | 5.1.0 | 4.3.65 | 4.3.61 |

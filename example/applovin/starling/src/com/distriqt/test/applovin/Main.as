@@ -6,8 +6,6 @@
  */
 package com.distriqt.test.applovin
 {
-	import com.distriqt.extension.ironsource.IronSource;
-	
 	import feathers.controls.Button;
 	import feathers.controls.ScrollContainer;
 	import feathers.layout.HorizontalAlign;
@@ -101,6 +99,8 @@ package com.distriqt.test.applovin
 			addChild( _tests );
 			addChild( _text );
 			addChild( _container );
+
+			resizeHandler();
 		}
 		
 		
@@ -123,6 +123,40 @@ package com.distriqt.test.applovin
 			removeEventListener(Event.ADDED_TO_STAGE, addedToStageHandler );
 			new MetalWorksMobileTheme();
 			createUI();
+			stage.addEventListener( Event.RESIZE, resizeHandler );
+		}
+
+
+		private function resizeHandler( event:Event = null ):void
+		{
+			var margin:int = 60;
+			var padding:int = 5;
+			if (_text)
+			{
+				_text.y = margin;
+				_text.width = stage.stageWidth;
+				_text.height = stage.stageHeight - _text.y - margin;
+
+//				_text.width = stage.stageWidth - (scaled.left + scaled.right) - padding * 2;
+//				_text.height = stage.stageHeight - (scaled.top + scaled.bottom) - padding * 2;
+			}
+			if (_container)
+			{
+				var layout:VerticalLayout = new VerticalLayout();
+				layout.horizontalAlign = HorizontalAlign.RIGHT;
+				layout.verticalAlign = VerticalAlign.BOTTOM;
+				layout.gap = padding;
+
+				layout.paddingTop = margin;
+				layout.paddingLeft = padding;
+				layout.paddingRight = padding;
+				layout.paddingBottom = margin;
+
+				_container.width = stage.stageWidth;
+				_container.height = stage.stageHeight;
+				_container.layout = layout;
+			}
+
 		}
 		
 		

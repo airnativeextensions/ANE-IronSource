@@ -2,4 +2,4 @@
 
 | Extension | Version | Android Lib | iOS Lib |
 | --- | --- | --- | --- |
-| com.distriqt.ironsource.AppLovin | 13.0.1 | 4.3.50 | 4.3.52 |
+| com.distriqt.ironsource.AppLovin | 13.1.0 | 4.3.55 | 4.3.57 |

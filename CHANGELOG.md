@@ -1,3 +1,63 @@
+###### 2026.12.24 [v4.2.0]
+
+```
+Updates the ironSource (Unity LevelPlay) SDK to Android v8.12.0 and iOS v8.13.2 alongside all seven mediation network adapters, bundles the Ad Quality SDK directly inside `com.distriqt.IronSource`, and simplifies Android packaging by migrating to Maven Central and direct Gradle dependencies (removing redundant AndroidX, Play Services, and third-party [dependency extensions](https://docs.airnativeextensions.com/docs/faqs/packaging/dependency-extensions/)).
+
+This release also adds Android consumer ProGuard rules and iOS Simulator support across all extensions, and converts `com.distriqt.ironsource.AdQualitySDK` into a deprecated empty wrapper so existing projects upgrading do not encounter duplicate SDK symbol conflicts.
+
+> This update requires:
+> - **Android**: API level `21+` (Android 5.0+) for `com.distriqt.IronSource`, or API level `23+` (Android 6.0+) when using the AdMob mediation adapter; compiled against Android SDK `36`
+> - **iOS**: `15.0+`
+
+### Updates
+
+feat(android,ios): update ironsource sdk: android v8.12.0, iOS v8.13.2
+feat(adqualitysdk): bundle Ad Quality SDK directly inside com.distriqt.IronSource (android v7.26.2, iOS v9.9.0) and convert com.distriqt.ironsource.AdQualitySDK into a deprecated empty wrapper to prevent conflicts
+feat(android): add consumer proguard rules
+feat(ios): add ios simulator specific config and update minimum deployment target to iOS 15.0
+chore(android): migrate Gradle repositories from android-sdk.is.com to Maven Central
+chore(android): remove redundant androidx, play services, and third-party dependency extensions in favour of direct Gradle dependencies (com.distriqt.IDFA is recommended as an optional extension for Advertising ID / GAID support)
+chore(android): update compileSdk/targetSdkVersion to 36 and align minSdkVersion with included SDK requirements (API 21 for IronSource, API 23 for AdMob, API 19 for Facebook Audience)
+
+feat(admob): update admob sdk: android v4.3.53 (v24.5.0), ios v4.3.70 (v12.9.0)
+feat(applovin): update applovin sdk: android v4.3.55 (v13.3.1), ios v4.3.57 (v13.4.0)
+feat(chartboost): update chartboost sdk: android v4.3.23 (v9.9.3), ios v4.3.25 (v9.9.3)
+feat(digitalturbine): update digitalturbine sdk: android v4.3.40 (v8.3.8), ios v4.3.47 (v8.4.1)
+feat(facebookaudience): update facebookaudience sdk: android v4.3.52 (v6.21.0), ios v4.3.53 (v6.21.1)
+feat(unityads): update unityads sdk: android v4.3.65 (v4.17.0), ios v4.3.61 (v4.17.0)
+feat(vungle): update vungle sdk: android v4.3.31 (v7.5.1), ios v4.3.47 (v7.5.3)
+```
+
+###### 2026.12.24 [v4.2.0]
+
+```
+Updates the ironSource (Unity LevelPlay) SDK to Android v8.12.0 and iOS v8.13.2 alongside all seven mediation network adapters, bundles the Ad Quality SDK directly inside `com.distriqt.IronSource`, and simplifies Android packaging by migrating to Maven Central and direct Gradle dependencies (removing redundant AndroidX, Play Services, and third-party [dependency extensions](https://docs.airnativeextensions.com/docs/faqs/packaging/dependency-extensions/)).
+
+This release also adds Android consumer ProGuard rules and iOS Simulator support across all extensions, and converts `com.distriqt.ironsource.AdQualitySDK` into a deprecated empty wrapper so existing projects upgrading do not encounter duplicate SDK symbol conflicts.
+
+> This update requires:
+> - **Android**: API level `21+` (Android 5.0+) for `com.distriqt.IronSource`, or API level `23+` (Android 6.0+) when using the AdMob mediation adapter; compiled against Android SDK `36`
+> - **iOS**: `15.0+`
+
+### Updates
+
+feat(android,ios): update ironsource sdk: android v8.12.0, iOS v8.13.2
+feat(adqualitysdk): bundle Ad Quality SDK directly inside com.distriqt.IronSource (android v7.26.2, iOS v9.9.0) and convert com.distriqt.ironsource.AdQualitySDK into a deprecated empty wrapper to prevent conflicts
+feat(android): add consumer proguard rules
+feat(ios): add ios simulator specific config and update minimum deployment target to iOS 15.0
+chore(android): migrate Gradle repositories from android-sdk.is.com to Maven Central
+chore(android): remove redundant androidx, play services, and third-party dependency extensions in favour of direct Gradle dependencies (com.distriqt.IDFA is recommended as an optional extension for Advertising ID / GAID support)
+chore(android): update compileSdk/targetSdkVersion to 36 and align minSdkVersion with included SDK requirements (API 21 for IronSource, API 23 for AdMob, API 19 for Facebook Audience)
+
+feat(admob): update admob sdk: android v4.3.53 (v24.5.0), ios v4.3.70 (v12.9.0)
+feat(applovin): update applovin sdk: android v4.3.55 (v13.3.1), ios v4.3.57 (v13.4.0)
+feat(chartboost): update chartboost sdk: android v4.3.23 (v9.9.3), ios v4.3.25 (v9.9.3)
+feat(digitalturbine): update digitalturbine sdk: android v4.3.40 (v8.3.8), ios v4.3.47 (v8.4.1)
+feat(facebookaudience): update facebookaudience sdk: android v4.3.52 (v6.21.0), ios v4.3.53 (v6.21.1)
+feat(unityads): update unityads sdk: android v4.3.65 (v4.17.0), ios v4.3.61 (v4.17.0)
+feat(vungle): update vungle sdk: android v4.3.31 (v7.5.1), ios v4.3.47 (v7.5.3)
+```
+
 ###### 2025.03.21 [v4.1.0]
 
 ```

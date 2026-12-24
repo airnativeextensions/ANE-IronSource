@@ -4,6 +4,8 @@
  */
 package com.distriqt.test.ironsource
 {
+	import com.distriqt.extension.idfa.AdvertisingIdInfo;
+	import com.distriqt.extension.idfa.IDFA;
 	import com.distriqt.extension.ironsource.IronSource;
 	import com.distriqt.extension.ironsource.IronSourceBannerSize;
 	import com.distriqt.extension.ironsource.events.BannerAdEvent;
@@ -39,33 +41,20 @@ package com.distriqt.test.ironsource
 
 					IronSource.instance.setDynamicUserId( "test_dynamic_identifier_1" );
 
-//					IronSource.instance.addEventListener( "onRewardedVideoAdOpened", onRewardedVideoAdOpened );
-//					IronSource.instance.addEventListener( "onRewardedVideoAdClosed", onRewardedVideoAdClosed );
-//					IronSource.instance.addEventListener( "onRewardedVideoAvailabilityChanged", onRewardedVideoAvailabilityChanged );
-//					IronSource.instance.addEventListener( "onRewardedVideoAdStarted", onRewardedVideoAdStarted );
-//					IronSource.instance.addEventListener( "onRewardedVideoAdEnded", onRewardedVideoAdEnded );
-//					IronSource.instance.addEventListener( "onRewardedVideoAdRewarded", onRewardedVideoAdRewarded );
-//					IronSource.instance.addEventListener( "onRewardedVideoAdShowFailed", onRewardedVideoAdShowFailed );
-//					IronSource.instance.addEventListener( "onRewardedVideoAdClicked", onRewardedVideoAdClicked );
-
 					IronSource.instance.addEventListener( RewardedVideoAdEvent.OPENED, onRewardedVideoAdOpened );
 					IronSource.instance.addEventListener( RewardedVideoAdEvent.CLOSED, onRewardedVideoAdClosed );
-					IronSource.instance.addEventListener( RewardedVideoAdEvent.AVAILABILITY_CHANGED,
-														  onRewardedVideoAvailabilityChanged );
+					IronSource.instance.addEventListener( RewardedVideoAdEvent.AVAILABILITY_CHANGED, onRewardedVideoAvailabilityChanged );
 					IronSource.instance.addEventListener( RewardedVideoAdEvent.REWARDED, onRewardedVideoAdRewarded );
-					IronSource.instance.addEventListener( RewardedVideoAdEvent.SHOW_FAILED,
-														  onRewardedVideoAdShowFailed );
+					IronSource.instance.addEventListener( RewardedVideoAdEvent.SHOW_FAILED, onRewardedVideoAdShowFailed );
 					IronSource.instance.addEventListener( RewardedVideoAdEvent.CLICKED, onRewardedVideoAdClicked );
 
-					IronSource.instance.addEventListener( "onInterstitialAdReady", onInterstitialAdReady );
-					IronSource.instance.addEventListener( "onInterstitialAdLoadFailed", onInterstitialAdLoadFailed );
-					IronSource.instance.addEventListener( "onInterstitialAdOpened", onInterstitialAdOpened );
-					IronSource.instance.addEventListener( "onInterstitialAdClosed", onInterstitialAdClosed );
-					IronSource.instance.addEventListener( "onInterstitialAdShowSucceeded",
-														  onInterstitialAdShowSucceeded );
-					IronSource.instance.addEventListener( "onInterstitialAdShowFailed", onInterstitialAdShowFailed );
-					IronSource.instance.addEventListener( "onInterstitialAdClicked", onInterstitialAdClicked );
-
+					IronSource.instance.addEventListener( InterstitialAdEvent.READY, onInterstitialAdReady );
+					IronSource.instance.addEventListener( InterstitialAdEvent.FAILED, onInterstitialAdLoadFailed );
+					IronSource.instance.addEventListener( InterstitialAdEvent.OPENED, onInterstitialAdOpened );
+					IronSource.instance.addEventListener( InterstitialAdEvent.CLOSED, onInterstitialAdClosed );
+					IronSource.instance.addEventListener( InterstitialAdEvent.SHOW_SUCCEEDED, onInterstitialAdShowSucceeded );
+					IronSource.instance.addEventListener( InterstitialAdEvent.SHOW_FAILED, onInterstitialAdShowFailed );
+					IronSource.instance.addEventListener( InterstitialAdEvent.CLICKED, onInterstitialAdClicked );
 
 					IronSource.instance.addEventListener( BannerAdEvent.LOADED, bannerHandler );
 					IronSource.instance.addEventListener( BannerAdEvent.LOAD_FAILED, bannerLoadFailedHandler );
@@ -79,21 +68,19 @@ package com.distriqt.test.ironsource
 					IronSource.instance.addEventListener( OfferwallEvent.OPENED, offerwallHandler );
 					IronSource.instance.addEventListener( OfferwallEvent.CLOSED, offerwallHandler );
 					IronSource.instance.addEventListener( OfferwallEvent.AD_CREDITED, adCreditedHandler );
-					IronSource.instance.addEventListener( OfferwallEvent.GETOFFERWALLCREDITS_FAILED,
-														  offerwallErrorHandler );
-
+					IronSource.instance.addEventListener( OfferwallEvent.GETOFFERWALLCREDITS_FAILED, offerwallErrorHandler );
 
 					IronSource.instance.init( Config.IRONSRC_APP_KEY, [
 						IronSource.BANNER,
 						IronSource.REWARDED_VIDEO,
-						IronSource.INTERSTITIAL,
-						IronSource.OFFERWALL
+						IronSource.INTERSTITIAL
 					] );
 
 					IronSource.instance.validateIntegration();
 
 					log( "IronSource Version:        " + IronSource.instance.version );
 					log( "IronSource Native Version: " + IronSource.instance.nativeVersion );
+
 
 				}
 
@@ -111,7 +98,19 @@ package com.distriqt.test.ironsource
 
 		public function getAdvertisingId():void
 		{
-			log( "IronSource Advertising Id: " + IronSource.instance.getAdvertiserId() );
+			IDFA.service.requestAuthorisation(
+					function ( status:String ):void
+					{
+						log( "IDFA Authorisation Status: " + status );
+						IDFA.service.getIDFA(
+								function ( info:AdvertisingIdInfo ):void
+								{
+									log( "ADID: " + info.identifier );
+								} );
+					} );
+
+
+			log( "IronSource ADID: " + IronSource.service.getAdvertiserId() );
 		}
 
 

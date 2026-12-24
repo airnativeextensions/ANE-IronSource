@@ -2,4 +2,4 @@
 
 | Extension | Version | Android Lib | iOS Lib |
 | --- | --- | --- | --- |
-| com.distriqt.ironsource.Chartboost | 10.0.1 | 4.3.19 | 4.3.20 |
+| com.distriqt.ironsource.Chartboost | 10.1.0 | 4.3.23 | 4.3.25 |

@@ -25,13 +25,13 @@ We developed this extension so we can update it to match the latest native versi
 - Single API interface - your code works across supported platforms with no modifications
 - Sample project code and ASDocs reference
 - Mediation:
-  - AdColony
   - AdMob
   - AppLovin
   - Chartboost
+  - Digital Turbine
   - Facebook Audience
-  - Tapjoy
   - UnityAds
+  - Vungle
 
 
 

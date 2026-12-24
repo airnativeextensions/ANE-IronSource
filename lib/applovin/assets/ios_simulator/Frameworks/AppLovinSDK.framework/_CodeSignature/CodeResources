@@ -30,7 +30,7 @@
 		</data>
 		<key>AppLovinSDKResources.bundle/Assets.car</key>
 		<data>
-		+MBtkLDZH3F2zHRxkmAoECyW25c=
+		Zkw1lLZDrRZT9RDKXMN4EwHjCs0=
 		</data>
 		<key>AppLovinSDKResources.bundle/Base.lproj/Localizable.strings</key>
 		<dict>
@@ -43,11 +43,7 @@
 		</dict>
 		<key>AppLovinSDKResources.bundle/Info.plist</key>
 		<data>
-		Mpboeqd+XEL4ndq+a3YUX5anw9s=
-		</data>
-		<key>AppLovinSDKResources.bundle/MAHybridNativeAdView.nib</key>
-		<data>
-		vexfWf9Q6UU9GOyqEi/3MYhzNnc=
+		S/PNVapEwVq/n9md3M6YeHBDj3w=
 		</data>
 		<key>AppLovinSDKResources.bundle/MANativeAdBannerView.nib</key>
 		<data>
@@ -65,13 +61,9 @@
 		<data>
 		8h9oVqkvdECBLXJpt/XR2b4XKcQ=
 		</data>
-		<key>AppLovinSDKResources.bundle/MANativeAdMediumTemplate1.nib</key>
+		<key>AppLovinSDKResources.bundle/MANativeAdTemplate1.nib</key>
 		<data>
-		JSPAJ+qqDHArQPPIRyt0a79Im7c=
-		</data>
-		<key>AppLovinSDKResources.bundle/MANativeAdSmallTemplate1.nib</key>
-		<data>
-		g9B+CRz+6arjXe59t8i2fb35dbE=
+		abrjqwEJqQNI+2hLfA22r1hQ/iM=
 		</data>
 		<key>AppLovinSDKResources.bundle/MANativeAdVerticalBannerView.nib</key>
 		<data>
@@ -87,11 +79,11 @@
 		</data>
 		<key>AppLovinSDKResources.bundle/OMLICENSE</key>
 		<data>
-		Eq/AvBcL2+jfm6NHJidXNHfgAcM=
+		SGCet3y1zOIk0w1RoZVEbhBBspg=
 		</data>
 		<key>AppLovinSDKResources.bundle/_CodeSignature/CodeDirectory</key>
 		<data>
-		245BG+N/GAeg0RQVaz4n16wZAlc=
+		blbl+MnGvL8k1GxbHmgMtQFJjDM=
 		</data>
 		<key>AppLovinSDKResources.bundle/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -99,11 +91,11 @@
 		</data>
 		<key>AppLovinSDKResources.bundle/_CodeSignature/CodeRequirements-1</key>
 		<data>
-		xAfiSpP3ABzR7LLJf6kC4l8MV+s=
+		DKTtwPDt/KnUwDi89gKk0r2ZOr0=
 		</data>
 		<key>AppLovinSDKResources.bundle/_CodeSignature/CodeResources</key>
 		<data>
-		sVib0+PQ25n2UIpK0RPd7Au7JHg=
+		9SfFlFVM8Bzn9bxyCBnpHHgOw50=
 		</data>
 		<key>AppLovinSDKResources.bundle/_CodeSignature/CodeSignature</key>
 		<data>
@@ -167,9 +159,9 @@
 		<data>
 		xrLmOHGKRkA1PdlxjX8QdhUlYC8=
 		</data>
-		<key>AppLovinSDKResources.bundle/omsdk-v1.4.12.js</key>
+		<key>AppLovinSDKResources.bundle/omsdk-v1.5.3.js</key>
 		<data>
-		xFoo41tIvFKNNRq9NwW500wQtM8=
+		QGf4WdeRTCSlqIhGAQ2SefJqVSo=
 		</data>
 		<key>AppLovinSDKResources.bundle/zh-Hans.lproj/Localizable.strings</key>
 		<dict>
@@ -223,7 +215,7 @@
 		</data>
 		<key>Headers/ALAdView.h</key>
 		<data>
-		7kn0J8kUxhpkgEkyuUq+DHc4HDU=
+		Pv/qGsQbRObQibhPF9o5goY8nBk=
 		</data>
 		<key>Headers/ALAdViewEventDelegate.h</key>
 		<data>
@@ -275,7 +267,7 @@
 		</data>
 		<key>Headers/ALEventService.h</key>
 		<data>
-		v8RjmcJ2q0Zl4xGmHF3vZQ/S9pk=
+		sAS6AJ19S7L4Yp/1PE9n6dbjnDU=
 		</data>
 		<key>Headers/ALEventTypes.h</key>
 		<data>
@@ -283,11 +275,11 @@
 		</data>
 		<key>Headers/ALIncentivizedInterstitialAd.h</key>
 		<data>
-		7KIOtdZmjnoQdxJNq1aJYhYj+3w=
+		dLkuG4ASTuglSBCnR8C8ecNpxzo=
 		</data>
 		<key>Headers/ALInterstitialAd.h</key>
 		<data>
-		3d6N6kY+zNWeZ/gLm9TyNpkpViM=
+		qjiD+BTC66o4mktu8YkH4H56pcs=
 		</data>
 		<key>Headers/ALMacros.h</key>
 		<data>
@@ -295,7 +287,7 @@
 		</data>
 		<key>Headers/ALMediationAdapter.h</key>
 		<data>
-		vvqTVNatU7gyEGo4qvXBsvbpAlg=
+		R3UcbHrxTKT3LF/E4KfsZiiKe7s=
 		</data>
 		<key>Headers/ALMediationAdapterRouter.h</key>
 		<data>
@@ -303,7 +295,7 @@
 		</data>
 		<key>Headers/ALMediationProvider.h</key>
 		<data>
-		YNy4ZYe3GKUAHzHjFaTnqIc8hqw=
+		iKXejCDgC33B3+PzOMrVfATOBlo=
 		</data>
 		<key>Headers/ALPostbackDelegate.h</key>
 		<data>
@@ -315,19 +307,19 @@
 		</data>
 		<key>Headers/ALSdk.h</key>
 		<data>
-		dgXd1tKHy20w4zTWgSk64hW6Bo8=
+		SxIEI2oaYpoyqR3LrJjZoZbg1jo=
 		</data>
 		<key>Headers/ALSdkConfiguration.h</key>
 		<data>
-		le5wo5gj/WRv+w4hwlyvNTDtvUM=
+		uP/I5uM+7Kja/o8nFMCeYxkIZRg=
 		</data>
 		<key>Headers/ALSdkInitializationConfiguration.h</key>
 		<data>
-		DxdaP9l2VZOHVGz5h+tHRc+b0JM=
+		QxPQnv1ytpjppGk62H8eeQ6yP/w=
 		</data>
 		<key>Headers/ALSdkSettings.h</key>
 		<data>
-		EFgJRJWgYAUMMzbqvsiD2AdalRg=
+		177p+tE16Pv3Uyc6dMIORpCs7KA=
 		</data>
 		<key>Headers/ALTermsAndPrivacyPolicyFlowSettings.h</key>
 		<data>
@@ -343,11 +335,11 @@
 		</data>
 		<key>Headers/AppLovinSDK-Swift.h</key>
 		<data>
-		NUF9BVSLGixwY1S+d9LHysmE46c=
+		efIiSL2XSq+Cm6fuGW2MtFtrMnM=
 		</data>
 		<key>Headers/AppLovinSDK.h</key>
 		<data>
-		rPdYhr3IolIpgQzSzOw+gVuqNgg=
+		eeMU73xME2Q0UdVul5hDTDeaPQM=
 		</data>
 		<key>Headers/MAAd.h</key>
 		<data>
@@ -367,7 +359,7 @@
 		</data>
 		<key>Headers/MAAdPlacer.h</key>
 		<data>
-		mIFmJJvCjpnEOjC+2VRXNl6uhZw=
+		E6HXfBqyK5FFKdORMNUpVYL5cv4=
 		</data>
 		<key>Headers/MAAdPlacerSettings.h</key>
 		<data>
@@ -387,7 +379,7 @@
 		</data>
 		<key>Headers/MAAdView.h</key>
 		<data>
-		bbK7v6IlqVITOyMRnr/k3ZrfUzY=
+		b6AyfN1g2R23nKfLxVik4UQOrLE=
 		</data>
 		<key>Headers/MAAdViewAdDelegate.h</key>
 		<data>
@@ -401,9 +393,13 @@
 		<data>
 		qmhu8q7OHhWaqw3miDpAtIlxDNQ=
 		</data>
+		<key>Headers/MAAdViewConfiguration.h</key>
+		<data>
+		aIS5BNErajQpUN1MLEjasLfspXs=
+		</data>
 		<key>Headers/MAAdWaterfallInfo.h</key>
 		<data>
-		m10PuziIiNi8cy0wMPn4fqGhorM=
+		EXRMsSaLnH6YxBWssCtyVLLdk0I=
 		</data>
 		<key>Headers/MAAdapter.h</key>
 		<data>
@@ -431,7 +427,7 @@
 		</data>
 		<key>Headers/MAAppOpenAd.h</key>
 		<data>
-		f9zG0d6XAW5BTL8MfnyFU2PRxZo=
+		hS/+TN+N8AP/KA8NDqpatSV9cK4=
 		</data>
 		<key>Headers/MAAppOpenAdapter.h</key>
 		<data>
@@ -467,7 +463,7 @@
 		</data>
 		<key>Headers/MAInterstitialAd.h</key>
 		<data>
-		BwNX5WIM3CxpQJPoMHLtShk/odA=
+		4JnjqQkQF3BQDuGJ83cNfXK8zfw=
 		</data>
 		<key>Headers/MAInterstitialAdapter.h</key>
 		<data>
@@ -499,7 +495,7 @@
 		</data>
 		<key>Headers/MANativeAdLoader.h</key>
 		<data>
-		JgkB2WgZ1lqv101UJezkJYUyr+k=
+		5+/wzpa0eG3XpOhIfxlRl7z1W0I=
 		</data>
 		<key>Headers/MANativeAdView.h</key>
 		<data>
@@ -519,7 +515,7 @@
 		</data>
 		<key>Headers/MARewardedAd.h</key>
 		<data>
-		8q8rbZPb1dFX+FG6h7e1dlxAqYY=
+		J/vkb7nW95YEXoCAoV/qwD6GLQI=
 		</data>
 		<key>Headers/MARewardedAdDelegate.h</key>
 		<data>
@@ -571,47 +567,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		QKqOBhaxWZfVqWPllbytUX9D3RU=
+		3tlFXfepjMxKVTu2ySKj43U/CAU=
 		</data>
 		<key>Modules/AppLovinSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		L9TgQ9pfDci8cP4O8L62OtmM2nw=
+		VHl+8/BwpZy92nK9paG5VJHFc1A=
 		</data>
 		<key>Modules/AppLovinSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		d2vL+fbhaIh44hF1squ7QvpHhlQ=
+		qkYtI67E2ZaIdLUIBy4IH0eqOhw=
 		</data>
 		<key>Modules/AppLovinSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		hfnaIMMyjAWF4LfP9kF8sQGQQxA=
+		+tyhZGoDmbBATy8j9QLhOyUwSrc=
 		</data>
 		<key>Modules/AppLovinSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		d2vL+fbhaIh44hF1squ7QvpHhlQ=
+		qkYtI67E2ZaIdLUIBy4IH0eqOhw=
 		</data>
 		<key>Modules/AppLovinSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		ccgjDJ7ZkIoZ98j7JdBb+XzcdzA=
+		nIPzLgkFClNSHyTb3I7zoF6pEXo=
 		</data>
 		<key>Modules/AppLovinSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		L9TgQ9pfDci8cP4O8L62OtmM2nw=
+		VHl+8/BwpZy92nK9paG5VJHFc1A=
 		</data>
 		<key>Modules/AppLovinSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		fUdeY32606zkjsrvw2belO6jJbk=
+		MGWhTB18L0SgozfIEMDSe4UbWU0=
 		</data>
 		<key>Modules/AppLovinSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		839VOa40OyRI04A8jFrsKGcg+b0=
+		lPHxmLVCF6X0bP6KeJI3Wnh0a1o=
 		</data>
 		<key>Modules/AppLovinSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		fUdeY32606zkjsrvw2belO6jJbk=
+		MGWhTB18L0SgozfIEMDSe4UbWU0=
 		</data>
 		<key>Modules/AppLovinSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		zxJzYQzfNquAmwgtoc3NgsVecwM=
+		gHHbpUd+/DfGeaoMLUvsHlulc3A=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -670,7 +666,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lc9OXDVCSCB97QrqAEh3LGnhIj1cBOo9l1bdn0UWy+A=
+			m7+3qPcOras05kPDaBZF1i3zXSTULg/YfcVOlIFFa5Q=
 			</data>
 		</dict>
 		<key>AppLovinSDKResources.bundle/Base.lproj/Localizable.strings</key>
@@ -686,14 +682,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ol26ufJCDt8zKdVAfmqlMgz6mbQnlcuOuyqxpB0tmfQ=
-			</data>
-		</dict>
-		<key>AppLovinSDKResources.bundle/MAHybridNativeAdView.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			zUF32N+bD2EFU0zlDYGGKapPU/6hdVV0RuNyD5FYthQ=
+			vk00QBbtPfjg/cEO+XUA9s/2qzyHGYi+kCAWkgzhbAQ=
 			</data>
 		</dict>
 		<key>AppLovinSDKResources.bundle/MANativeAdBannerView.nib</key>
@@ -724,18 +713,11 @@
 			5as5tn265qeA8rm0pCgrn/LZoJpb/o/xhEmCk1ozH7I=
 			</data>
 		</dict>
-		<key>AppLovinSDKResources.bundle/MANativeAdMediumTemplate1.nib</key>
+		<key>AppLovinSDKResources.bundle/MANativeAdTemplate1.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OJ+RQWr2V+mfqe2CDPIsysgLxic/qCDIlOyf0ZVUXSI=
-			</data>
-		</dict>
-		<key>AppLovinSDKResources.bundle/MANativeAdSmallTemplate1.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			orSAEKNkPyklTYnt+XruYp6/o8LM0Y5hzmQwem9/azY=
+			y35JmtpS2K0aAQzYk4JnA90cZABzHfBGonvZ1m3E4ic=
 			</data>
 		</dict>
 		<key>AppLovinSDKResources.bundle/MANativeAdVerticalBannerView.nib</key>
@@ -763,14 +745,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YeXJiTAU447VjJbPUiB4yoLGGli+nQlwWl1J5cZT9+I=
+			wX2kHozHtoxWzo+1TzdTvOjMrpme5WmGXjjWfdeNCSc=
 			</data>
 		</dict>
 		<key>AppLovinSDKResources.bundle/_CodeSignature/CodeDirectory</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			oyqzCSciJ9FskJHmIRqpq4RpBMWhcEVYOf4RyRMSZmU=
+			7/Y7gisiux8amye/kL0I4+VFDNEB2TVbYA9jpJKtdwU=
 			</data>
 		</dict>
 		<key>AppLovinSDKResources.bundle/_CodeSignature/CodeRequirements</key>
@@ -784,14 +766,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6TGpDEHlcn85bDF3+sW0MgHms+Y/doH3njbT9NERC0U=
+			sFmyDgo+aTvR7UgU2UtKF44JULy3xFYncQ5dBt/yQRo=
 			</data>
 		</dict>
 		<key>AppLovinSDKResources.bundle/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xpLQ0UsvoNRSGDL8pYIWSATt3gukTFlegOMCli+3+y0=
+			XXP/x+ceRKdY6YOLbv0jRExo8gNfRRYmM3NJltAQ5qQ=
 			</data>
 		</dict>
 		<key>AppLovinSDKResources.bundle/_CodeSignature/CodeSignature</key>
@@ -862,11 +844,11 @@
 			WUTtOynoFPERt7tbMpqwDPv3YX9EfZjQDLz1X3hRVww=
 			</data>
 		</dict>
-		<key>AppLovinSDKResources.bundle/omsdk-v1.4.12.js</key>
+		<key>AppLovinSDKResources.bundle/omsdk-v1.5.3.js</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			iWz5BbK1YoGNpY4Z4ltSUIPxhjj2ubDXxq6kEamQdYU=
+			3hWBhbztuR6RkPOvM8mRyykVlS01tgBQ+FBIAKzTLM4=
 			</data>
 		</dict>
 		<key>AppLovinSDKResources.bundle/zh-Hans.lproj/Localizable.strings</key>
@@ -947,7 +929,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GrlqvqlhgMBTKVyoj04qMhIGSQSRTUYg1tB7Wbrhk/8=
+			6IAAiw7CsTgVzNtK3n0ceatsM6yMUdvvDc4uElKTrzI=
 			</data>
 		</dict>
 		<key>Headers/ALAdViewEventDelegate.h</key>
@@ -1038,7 +1020,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8KYTrNxsQ9nyyR/iA2vWLjiaf8TGvVz+dGXnenRdTBk=
+			FG24b/qCpjXZ4TXvVohFKLovgO/SIB3bPKfrQ9yUOd0=
 			</data>
 		</dict>
 		<key>Headers/ALEventTypes.h</key>
@@ -1052,14 +1034,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			SicbxwTvIjZ/AlS9TTJ/3RHIKmYGSa5RbSYD6NnZM/8=
+			P+M6mKZvdo+34DMyAxk0fzlUZMRaYTGKE1KHlHXXfGo=
 			</data>
 		</dict>
 		<key>Headers/ALInterstitialAd.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			c8hC2u8BQAtYNCqqalUn76t9DaF7Vywtz30pMVsxYJo=
+			DzoPdn6lxjQFKd8+EQ3hASr6+gTF40rgfq0JDTLG6jY=
 			</data>
 		</dict>
 		<key>Headers/ALMacros.h</key>
@@ -1073,7 +1055,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			INL8tbBtfeRzfxO3kRklAChm9GyFFZOm4BDU6ouzISk=
+			I7Ogc97a2dZ+0UBMwR31H2dCKvclBfwn9eAPEa6u/OA=
 			</data>
 		</dict>
 		<key>Headers/ALMediationAdapterRouter.h</key>
@@ -1087,7 +1069,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			gG7kj1QjEygrcDC0uxuce2hgp2rW08/iZrEoYuoXqwo=
+			T/AdqwKR3/BkrimD75C0/uNvXgPJmpGEnlZu+UQrseU=
 			</data>
 		</dict>
 		<key>Headers/ALPostbackDelegate.h</key>
@@ -1108,28 +1090,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JuU9c4j+jZihaD+xtm5UgkchZtvIdxORKhN/BKKlafc=
+			bp/GRgz70HlbmH9IeRrl37Uxd+xbGZ5FR6X082gMz7A=
 			</data>
 		</dict>
 		<key>Headers/ALSdkConfiguration.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VaEgidO0D7dOte32zC/54pVCOZAZy/c6KhMjHJvH3Ss=
+			XtkXBi9D+fgOO1XkH1Gs8x85eU55Jua8k/3kyqOF8HM=
 			</data>
 		</dict>
 		<key>Headers/ALSdkInitializationConfiguration.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			idvT3XbyeEEf17ducBGTmPki2iCJOuVO1xMOOvQNzhA=
+			kxg5Gw1+Eur5qcOfDVTCYRbgr0EVNEDAeup0CJY8gn8=
 			</data>
 		</dict>
 		<key>Headers/ALSdkSettings.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cWFe1veT0UYQPO5iWJdlprzD2Iq9TomRE3Qg3093yVQ=
+			YzU9myNHOyFyedpsVnxMOJ/8r8VOP71Imb0SJUiWie8=
 			</data>
 		</dict>
 		<key>Headers/ALTermsAndPrivacyPolicyFlowSettings.h</key>
@@ -1157,14 +1139,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xq3QPnFcsmi+PJ1KBeY7ujIvALgDo3Kzry1R0204zYM=
+			Ah5d8XDbK3gM+jAQvHe4NALb69aS1FRTNBotJS8dZ5U=
 			</data>
 		</dict>
 		<key>Headers/AppLovinSDK.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			h/1m2FyccTtHNsHsOJHwS/tgfEiE86TYguIhT+OeMxs=
+			2NM5ZW+uPX6EHJ8QAprH5agDA4RUemS87CXdxfQ3PCA=
 			</data>
 		</dict>
 		<key>Headers/MAAd.h</key>
@@ -1199,7 +1181,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BwGIPAqSbp/n+bxpNfJOlvRWckVRRe+TA2EzULvUI0U=
+			NzQsTfgjvlB8NPHLvoACul5bTnDtBiNDCUbj11I+LnA=
 			</data>
 		</dict>
 		<key>Headers/MAAdPlacerSettings.h</key>
@@ -1234,7 +1216,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			z6XoDIeqF3vDV2MhMWDl7/5zq30ny7IBtQKf1UY1Mm4=
+			pCv0QMqH2/PEDn/YRFOTCPmlkNLxftlzvS33QFNeuiE=
 			</data>
 		</dict>
 		<key>Headers/MAAdViewAdDelegate.h</key>
@@ -1258,11 +1240,18 @@
 			85gFB6WprqXnFMOKIzJEaCNnumPgP8+Gqb7F6b0bx/k=
 			</data>
 		</dict>
+		<key>Headers/MAAdViewConfiguration.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			MEyy2mrTvP5tycIPlzhSLmCaOx8uRy8IRUwtTvjcTJQ=
+			</data>
+		</dict>
 		<key>Headers/MAAdWaterfallInfo.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZDcDWZivft5qeG3qtQvqpIeHFCFZKcqNMneN31fCOeM=
+			0tebgLZ+PXl6VhHu0BCI59D2VkxiY1vzF2qDVZSyVdY=
 			</data>
 		</dict>
 		<key>Headers/MAAdapter.h</key>
@@ -1311,7 +1300,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BHx+S9/NuQzeYwF/OvqNqej/nQjEZAvS0LBZBj045HY=
+			Eq27il8qs/1KXL4ymHzwHb5MTaQVqUxDAHfY+LACu7w=
 			</data>
 		</dict>
 		<key>Headers/MAAppOpenAdapter.h</key>
@@ -1374,7 +1363,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			V8hBiLBVVh25TlYtFYjn5ygeY8mQq9g5Ed+CcoaGVYc=
+			UGIdTo093y1hUG10tIZfIfDwrTmPJDBCb7qfQCuMy44=
 			</data>
 		</dict>
 		<key>Headers/MAInterstitialAdapter.h</key>
@@ -1430,7 +1419,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Vl1bICtniFVdfadDXHUkznqfcL0dxdxOj8wVggWAFr0=
+			0hAQ03dCm3170OTSBYETn2hK7NQQMYOL0t1Vmz0lnQ0=
 			</data>
 		</dict>
 		<key>Headers/MANativeAdView.h</key>
@@ -1465,7 +1454,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hxOq/xDC0zsEDtV4xwtEJMsjOMQr4mHHoN12cRsRT0M=
+			pbO0Iwx1S1hzaLelZgBnmmt10zDKCQR1+Xa+kLc0YZ4=
 			</data>
 		</dict>
 		<key>Headers/MARewardedAdDelegate.h</key>
@@ -1556,70 +1545,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pJyo3Pspq2NDkK3xYfX0ni9xTgrjLDvQG/w5KJO5DlU=
+			UFbdCtAi2g0/P6dR3UByMGk5M98CFkwmLLd+4XKKCyc=
 			</data>
 		</dict>
 		<key>Modules/AppLovinSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			t0AsB3vEPikqEMD5xBOTfNQcEtIP1snuzj1jhcElm5k=
+			ax4LnAtdhepLH55rWEccPffE1P0JWFmJa2FBJnW2nQ8=
 			</data>
 		</dict>
 		<key>Modules/AppLovinSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1VOMr9Cmt+S/WRn7iLukw3k8R7X4EcrWSxyHKlKOu8A=
+			mK5sHs1MkmIwAKA/d2jHxgkjVJGKIiUZZjxYH1aBDKc=
 			</data>
 		</dict>
 		<key>Modules/AppLovinSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			t0AsB3vEPikqEMD5xBOTfNQcEtIP1snuzj1jhcElm5k=
+			ax4LnAtdhepLH55rWEccPffE1P0JWFmJa2FBJnW2nQ8=
 			</data>
 		</dict>
 		<key>Modules/AppLovinSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tEkOMZpni8VDCzlJaofj+uspxaggPb0goKICGkg4kbk=
+			H6BDS9bxLphnYersaxjS5vL0pooWApr6qUn15Ommgs8=
 			</data>
 		</dict>
 		<key>Modules/AppLovinSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pJyo3Pspq2NDkK3xYfX0ni9xTgrjLDvQG/w5KJO5DlU=
+			UFbdCtAi2g0/P6dR3UByMGk5M98CFkwmLLd+4XKKCyc=
 			</data>
 		</dict>
 		<key>Modules/AppLovinSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QVcjNtYmMie+IkFwAHIikyYdtWSZMemBGBRIb+A+Wr0=
+			rszwcwv4BqJECZB5X2fxvkLvc4swCMHgBvAIdsSaTrg=
 			</data>
 		</dict>
 		<key>Modules/AppLovinSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5ztww8TscN/8Nz3GGh3XA9RGYfcc1BHI/e7sISE6zU4=
+			F2rHhy+XBLrN9s1YbVhDwwzGVCU2y4Ufbckh0u9A6PE=
 			</data>
 		</dict>
 		<key>Modules/AppLovinSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QVcjNtYmMie+IkFwAHIikyYdtWSZMemBGBRIb+A+Wr0=
+			rszwcwv4BqJECZB5X2fxvkLvc4swCMHgBvAIdsSaTrg=
 			</data>
 		</dict>
 		<key>Modules/AppLovinSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LrtTUdqINRWhBmgtr80kV72txZ3WdYR9VKrrbU2fMSM=
+			BiwKIAEML29T3pABzds03X6L5ni7JT861JDT4pKFJ2I=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

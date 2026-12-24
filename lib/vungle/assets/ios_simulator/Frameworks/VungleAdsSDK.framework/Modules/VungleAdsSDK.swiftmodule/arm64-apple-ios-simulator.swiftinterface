@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 5.9.2 (swiftlang-5.9.2.2.56 clang-1500.1.0.2.5)
-// swift-module-flags: -target arm64-apple-ios12.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -module-name VungleAdsSDK
-// swift-module-flags-ignorable: -enable-bare-slash-regex
+// swift-compiler-version: Apple Swift version 6.0 effective-5.10 (swiftlang-6.0.0.9.10 clang-1600.0.26.2)
+// swift-module-flags: -target arm64-apple-ios12.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-bare-slash-regex -module-name VungleAdsSDK
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface
 import AVFAudio
 import AVFoundation
 import AdSupport
@@ -43,6 +43,7 @@ import zlib
   case leaderboard = 2
   case mrec = 3
   public init?(rawValue: Swift.Int)
+  @available(*, deprecated, message: "BannerSize will be depricated and will be replaced by VungleAdSize")
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
     get
@@ -235,9 +236,9 @@ import zlib
   final public func encode(to encoder: any Swift.Encoder) throws
   @objc deinit
 }
-@_inheritsConvenienceInitializers @objc @_Concurrency.MainActor(unsafe) public class MediaView : UIKit.UIView {
-  @_Concurrency.MainActor(unsafe) @objc override dynamic public init(frame: CoreFoundation.CGRect)
-  @_Concurrency.MainActor(unsafe) @objc required dynamic public init?(coder: Foundation.NSCoder)
+@_inheritsConvenienceInitializers @objc @_Concurrency.MainActor @preconcurrency public class MediaView : UIKit.UIView {
+  @_Concurrency.MainActor @preconcurrency @objc override dynamic public init(frame: CoreFoundation.CGRect)
+  @_Concurrency.MainActor @preconcurrency @objc required dynamic public init?(coder: Foundation.NSCoder)
   @objc deinit
 }
 @objc public protocol VungleBannerViewDelegate : ObjectiveC.NSObjectProtocol {
@@ -251,26 +252,26 @@ import zlib
   @objc optional func bannerAdDidClick(_ bannerView: VungleAdsSDK.VungleBannerView)
   @objc optional func bannerAdWillLeaveApplication(_ bannerView: VungleAdsSDK.VungleBannerView)
 }
-@_hasMissingDesignatedInitializers @objc @_Concurrency.MainActor(unsafe) public class VungleBannerView : UIKit.UIView {
-  @objc @_Concurrency.MainActor(unsafe) weak public var delegate: (any VungleAdsSDK.VungleBannerViewDelegate)?
-  @objc @_Concurrency.MainActor(unsafe) public init(placementId: Swift.String, vungleAdSize: VungleAdsSDK.VungleAdSize)
+@_hasMissingDesignatedInitializers @objc @_Concurrency.MainActor @preconcurrency public class VungleBannerView : UIKit.UIView {
+  @objc @_Concurrency.MainActor @preconcurrency weak public var delegate: (any VungleAdsSDK.VungleBannerViewDelegate)?
+  @objc @_Concurrency.MainActor @preconcurrency public init(placementId: Swift.String, vungleAdSize: VungleAdsSDK.VungleAdSize)
   @objc deinit
-  @objc @_Concurrency.MainActor(unsafe) public func load(_ bidPayload: Swift.String? = nil)
-  @objc @_Concurrency.MainActor(unsafe) public func set(extras: VungleAdsSDK.VungleAdsExtras)
-  @objc @_Concurrency.MainActor(unsafe) public var appId: Swift.String {
+  @objc @_Concurrency.MainActor @preconcurrency public func load(_ bidPayload: Swift.String? = nil)
+  @objc @_Concurrency.MainActor @preconcurrency public func set(extras: VungleAdsSDK.VungleAdsExtras)
+  @objc @_Concurrency.MainActor @preconcurrency public var appId: Swift.String {
     @objc get
   }
-  @objc @_Concurrency.MainActor(unsafe) public var placementId: Swift.String {
+  @objc @_Concurrency.MainActor @preconcurrency public var placementId: Swift.String {
     @objc get
   }
-  @objc @_Concurrency.MainActor(unsafe) public var eventId: Swift.String {
+  @objc @_Concurrency.MainActor @preconcurrency public var eventId: Swift.String {
     @objc get
   }
-  @objc @_Concurrency.MainActor(unsafe) public var creativeId: Swift.String {
+  @objc @_Concurrency.MainActor @preconcurrency public var creativeId: Swift.String {
     @objc get
   }
-  @objc @_Concurrency.MainActor(unsafe) public func getBannerSize() -> CoreFoundation.CGSize
-  @_Concurrency.MainActor(unsafe) @objc override dynamic public func didMoveToSuperview()
+  @objc @_Concurrency.MainActor @preconcurrency public func getBannerSize() -> CoreFoundation.CGSize
+  @_Concurrency.MainActor @preconcurrency @objc override dynamic public func didMoveToSuperview()
 }
 @objc public enum VungleError : Swift.Int {
   case unknownError = 0
@@ -337,12 +338,6 @@ import zlib
   case adLoadFailRetryAfter = 221
   case invalidWaterfallPlacementID = 222
   case staleCachedResponse = 223
-  case adNoFill = 10001
-  case adLoadTooFrequently = 10002
-  case adServerError = 20001
-  case adPublisherMismatch = 30001
-  case adInternalIntegrationError = 30002
-  case configNotFoundError = 30003
   case mraidError = 301
   case invalidIfaStatus = 302
   case adExpired = 304
@@ -374,7 +369,16 @@ import zlib
   case storeKitPresentationError = 2007
   case storeOverlayPresentationError = 2008
   case invalidPlayParameter = 2009
+  case storeOverlayDismissalError = 2010
+  case presenterDeallocatedBeforeLoadCompletion = 2011
   case outOfMemory = 3001
+  case vungleOitCreationError = 4000
+  case adNoFill = 10001
+  case adLoadTooFrequently = 10002
+  case adServerError = 20001
+  case adPublisherMismatch = 30001
+  case adInternalIntegrationError = 30002
+  case configNotFoundError = 30003
   public init?(rawValue: Swift.Int)
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
@@ -423,7 +427,7 @@ extension Foundation.Data {
   public func gunzipped() throws -> Foundation.Data
 }
 @objc public enum VungleAdSizeType : Swift.Int {
-  case regularBannerSizeType = 1, shortBannerSizeType, leaderboardSizeType, mrecSizeType, flexibleHeightSizeType, maxHeightSizeType, fixedSizeType
+  case regularBannerSizeType = 1, shortBannerSizeType, leaderboardSizeType, mrecSizeType, flexibleHeightSizeType, fixedSizeType
   public init?(rawValue: Swift.Int)
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
@@ -441,7 +445,6 @@ extension Foundation.Data {
 }
 extension VungleAdsSDK.VungleAdSize {
   @objc dynamic public class func VungleAdSizeWithWidth(_ width: CoreFoundation.CGFloat) -> VungleAdsSDK.VungleAdSize
-  @objc dynamic public class func VungleAdSizeWithWidthAndMAXHeight(width: CoreFoundation.CGFloat, maxHeight: CoreFoundation.CGFloat) -> VungleAdsSDK.VungleAdSize
   @objc dynamic public class func VungleAdSizeFromCGSize(_ size: CoreFoundation.CGSize) -> VungleAdsSDK.VungleAdSize
   @objc dynamic public class func VungleValidAdSizeFromCGSize(size: CoreFoundation.CGSize, placementId: Swift.String) -> VungleAdsSDK.VungleAdSize
 }

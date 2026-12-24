@@ -30,15 +30,11 @@
 		</data>
 		<key>Assets.car</key>
 		<data>
-		+MBtkLDZH3F2zHRxkmAoECyW25c=
+		Zkw1lLZDrRZT9RDKXMN4EwHjCs0=
 		</data>
 		<key>Base.lproj/Localizable.strings</key>
 		<data>
 		+n3goDGhz9XLhhqQk30KmjVmoi0=
-		</data>
-		<key>MAHybridNativeAdView.nib</key>
-		<data>
-		vexfWf9Q6UU9GOyqEi/3MYhzNnc=
 		</data>
 		<key>MANativeAdBannerView.nib</key>
 		<data>
@@ -56,13 +52,9 @@
 		<data>
 		8h9oVqkvdECBLXJpt/XR2b4XKcQ=
 		</data>
-		<key>MANativeAdMediumTemplate1.nib</key>
+		<key>MANativeAdTemplate1.nib</key>
 		<data>
-		JSPAJ+qqDHArQPPIRyt0a79Im7c=
-		</data>
-		<key>MANativeAdSmallTemplate1.nib</key>
-		<data>
-		g9B+CRz+6arjXe59t8i2fb35dbE=
+		abrjqwEJqQNI+2hLfA22r1hQ/iM=
 		</data>
 		<key>MANativeAdVerticalBannerView.nib</key>
 		<data>
@@ -78,7 +70,7 @@
 		</data>
 		<key>OMLICENSE</key>
 		<data>
-		Eq/AvBcL2+jfm6NHJidXNHfgAcM=
+		SGCet3y1zOIk0w1RoZVEbhBBspg=
 		</data>
 		<key>de.lproj/Localizable.strings</key>
 		<dict>
@@ -138,9 +130,9 @@
 		<data>
 		xrLmOHGKRkA1PdlxjX8QdhUlYC8=
 		</data>
-		<key>omsdk-v1.4.12.js</key>
+		<key>omsdk-v1.5.3.js</key>
 		<data>
-		xFoo41tIvFKNNRq9NwW500wQtM8=
+		QGf4WdeRTCSlqIhGAQ2SefJqVSo=
 		</data>
 		<key>zh-Hans.lproj/Localizable.strings</key>
 		<dict>
@@ -233,11 +225,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			+MBtkLDZH3F2zHRxkmAoECyW25c=
+			Zkw1lLZDrRZT9RDKXMN4EwHjCs0=
 			</data>
 			<key>hash2</key>
 			<data>
-			lc9OXDVCSCB97QrqAEh3LGnhIj1cBOo9l1bdn0UWy+A=
+			m7+3qPcOras05kPDaBZF1i3zXSTULg/YfcVOlIFFa5Q=
 			</data>
 		</dict>
 		<key>Base.lproj/Localizable.strings</key>
@@ -249,17 +241,6 @@
 			<key>hash2</key>
 			<data>
 			JPZAKGpAdtdBcUEM1ugczY4GaI5jVX+SwPt+vBs9kV4=
-			</data>
-		</dict>
-		<key>MAHybridNativeAdView.nib</key>
-		<dict>
-			<key>hash</key>
-			<data>
-			vexfWf9Q6UU9GOyqEi/3MYhzNnc=
-			</data>
-			<key>hash2</key>
-			<data>
-			zUF32N+bD2EFU0zlDYGGKapPU/6hdVV0RuNyD5FYthQ=
 			</data>
 		</dict>
 		<key>MANativeAdBannerView.nib</key>
@@ -306,26 +287,15 @@
 			5as5tn265qeA8rm0pCgrn/LZoJpb/o/xhEmCk1ozH7I=
 			</data>
 		</dict>
-		<key>MANativeAdMediumTemplate1.nib</key>
+		<key>MANativeAdTemplate1.nib</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			JSPAJ+qqDHArQPPIRyt0a79Im7c=
+			abrjqwEJqQNI+2hLfA22r1hQ/iM=
 			</data>
 			<key>hash2</key>
 			<data>
-			OJ+RQWr2V+mfqe2CDPIsysgLxic/qCDIlOyf0ZVUXSI=
-			</data>
-		</dict>
-		<key>MANativeAdSmallTemplate1.nib</key>
-		<dict>
-			<key>hash</key>
-			<data>
-			g9B+CRz+6arjXe59t8i2fb35dbE=
-			</data>
-			<key>hash2</key>
-			<data>
-			orSAEKNkPyklTYnt+XruYp6/o8LM0Y5hzmQwem9/azY=
+			y35JmtpS2K0aAQzYk4JnA90cZABzHfBGonvZ1m3E4ic=
 			</data>
 		</dict>
 		<key>MANativeAdVerticalBannerView.nib</key>
@@ -365,11 +335,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			Eq/AvBcL2+jfm6NHJidXNHfgAcM=
+			SGCet3y1zOIk0w1RoZVEbhBBspg=
 			</data>
 			<key>hash2</key>
 			<data>
-			YeXJiTAU447VjJbPUiB4yoLGGli+nQlwWl1J5cZT9+I=
+			wX2kHozHtoxWzo+1TzdTvOjMrpme5WmGXjjWfdeNCSc=
 			</data>
 		</dict>
 		<key>de.lproj/Localizable.strings</key>
@@ -461,15 +431,15 @@
 			WUTtOynoFPERt7tbMpqwDPv3YX9EfZjQDLz1X3hRVww=
 			</data>
 		</dict>
-		<key>omsdk-v1.4.12.js</key>
+		<key>omsdk-v1.5.3.js</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			xFoo41tIvFKNNRq9NwW500wQtM8=
+			QGf4WdeRTCSlqIhGAQ2SefJqVSo=
 			</data>
 			<key>hash2</key>
 			<data>
-			iWz5BbK1YoGNpY4Z4ltSUIPxhjj2ubDXxq6kEamQdYU=
+			3hWBhbztuR6RkPOvM8mRyykVlS01tgBQ+FBIAKzTLM4=
 			</data>
 		</dict>
 		<key>zh-Hans.lproj/Localizable.strings</key>

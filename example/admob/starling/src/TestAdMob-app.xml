@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<application xmlns="http://ns.adobe.com/air/application/51.1" >
+<application xmlns="http://ns.adobe.com/air/application/51.5" >
   <id>com.distriqt.test</id>
   <filename>TestAdMob</filename>
   <name>TestAdMob</name>
@@ -51,7 +51,7 @@
   </dict>
 </array>
 <key>MinimumOSVersion</key>
-<string>12.0</string>
+<string>15.0</string>
 <!-- iOS 14 AdNetwork -->
 <key>NSAdvertisingAttributionReportEndpoint</key>
 <string>https://postbacks-is.com</string>]]></InfoAdditions>
@@ -61,7 +61,7 @@
   </iPhone>
   <android>
     <manifestAdditions><![CDATA[<manifest android:installLocation="auto" >
-  <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="34"/>
+  <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="36"/>
 
   <uses-permission android:name="android.permission.INTERNET"/>
 
@@ -77,24 +77,11 @@
 </manifest>
 ]]></manifestAdditions>
   </android>
+  <resdir>res</resdir>
   <extensions>
-    <extensionID>androidx.appcompat</extensionID>
-    <extensionID>androidx.browser</extensionID>
-    <extensionID>androidx.constraintlayout</extensionID>
-    <extensionID>androidx.core</extensionID>
-    <extensionID>androidx.room</extensionID>
-    <extensionID>androidx.vectordrawable</extensionID>
-    <extensionID>androidx.work</extensionID>
-    <extensionID>com.distriqt.Adverts</extensionID>
     <extensionID>com.distriqt.Core</extensionID>
     <extensionID>com.distriqt.IronSource</extensionID>
     <extensionID>com.distriqt.ironsource.AdMob</extensionID>
-    <extensionID>com.distriqt.playservices.Ads</extensionID>
-    <extensionID>com.distriqt.playservices.AdsIdentifier</extensionID>
-    <extensionID>com.distriqt.playservices.AppSet</extensionID>
-    <extensionID>com.distriqt.playservices.Base</extensionID>
-    <extensionID>com.google.code.gson</extensionID>
-    <extensionID>com.google.guava</extensionID>
-    <extensionID>com.jetbrains.kotlin</extensionID>
+    <extensionID>com.distriqt.IDFA</extensionID>
   </extensions>
 </application>
